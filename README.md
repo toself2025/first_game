@@ -1,4 +1,4 @@
 # first_game
 This is my first game.
 ## play
-Input 2 numbers, it can print the total.
+Enter 2 numbers, and it will print the total.
